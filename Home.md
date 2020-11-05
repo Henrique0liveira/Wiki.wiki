@@ -1,10 +1,9 @@
-**# Documentação area de dados**
+# **Documentação area de dados**
 
-Esta pagina tem como objetivo mapear nossas documentações em forma de sumario
+_Esta pagina tem como objetivo mapear nossas documentações em forma de sumario_
 
+--------------------------------------------------------------------------------------
 
-***
-
-**## tabelas do Redshift**
+## **Tabelas do Redshift**
 
 * [Ft_produtos](https://github.com/Henrique0liveira/Wiki/wiki/FT_PRODUTOS)
