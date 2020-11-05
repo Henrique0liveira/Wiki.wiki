@@ -7,4 +7,4 @@ Esta pagina tem como objetivo mapear nossas documentações em forma de sumario
 
 **## tabelas do Redshift**
 
-* FT_PRODUTOS
+* [Ft_produtos](https://github.com/Henrique0liveira/Wiki/wiki/FT_PRODUTOS)
