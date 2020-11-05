@@ -1,6 +1,9 @@
 Aqui temos as informações sobre esta fato
 
 ### Metadados
+
+Para criar tabelas deve ser utilizado HTML
+
 > <table border="1">
 >     <tr>
 >         <td>Columns</td>
@@ -24,3 +27,9 @@ Aqui temos as informações sobre esta fato
 >         <td>13</td>
 >     </tr>
 > </table>
+
+PDFs não tem pré-visualização aqui porém tem no repositorio
+[pdf](https://github.com/Henrique0liveira/Wiki/blob/main/deAcordoGestor%20(1).pdf)
+
+Excel só sendo baixado
+[Excel](https://github.com/Henrique0liveira/Wiki/blob/main/test.xlsx)
