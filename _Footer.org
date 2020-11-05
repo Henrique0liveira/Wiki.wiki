@@ -1,3 +1,4 @@
 /Area de dados/
 
+Imagens apenas link, não hospeda imagens nem documentos na pagina
 [[https://seeklogo.com/images/C/Centauro_Esportes-logo-9F4EF0C4CA-seeklogo.com.png]]
