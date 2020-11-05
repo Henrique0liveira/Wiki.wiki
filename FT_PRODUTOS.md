@@ -1,1 +1,0 @@
-Aqui temos as informações sobre esta fato
