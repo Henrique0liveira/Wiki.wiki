@@ -1,5 +1,5 @@
 /Area de dados/
 
-Imagens apenas link, não hospeda imagens nem documentos na pagina
+Imagens apenas link, não hospeda imagens nem documentos na pagina, eu subi em um repositório a imagem e então usei [[https://github.com/Henrique0liveira/Wiki][GitRepo]]
 
-[[https://seeklogo.com/images/C/Centauro_Esportes-logo-9F4EF0C4CA-seeklogo.com.png]]
+[[https://github.com/Henrique0liveira/Wiki/blob/main/cent.png]]
