@@ -6,11 +6,11 @@ Para criar tabelas deve ser utilizado HTML
 
 > <table border="1">
 >     <tr>
->         <td>Columns</td>
->         <td>Type</td>
->         <td>Nullable</td>
->         <td>Length</td>
->         <td>Precision</td>
+>         <td><b>Columns</b></td>
+>         <td><b>Type</b></td>
+>         <td><b>Nullable</b></td>
+>         <td><b>Length</b></td>
+>         <td><b>Precision</b></td>
 >     </tr>
 >     <tr>
 >         <td>dat_chave</td>
