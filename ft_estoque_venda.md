@@ -28,6 +28,8 @@ Para criar tabelas deve ser utilizado HTML
 >     </tr>
 > </table>
 
+`select * from valores`
+
 PDFs não tem pré-visualização aqui porém tem no repositorio
 [pdf](https://github.com/Henrique0liveira/Wiki/blob/main/deAcordoGestor%20(1).pdf)
 
