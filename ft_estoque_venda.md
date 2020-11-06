@@ -29,6 +29,7 @@ Para criar tabelas deve ser utilizado HTML
 > </table>
 
 Exemplo de código
+
 `select
    *
 from
@@ -38,8 +39,10 @@ where
 
 
 PDFs não tem pré-visualização aqui porém tem no repositorio
+
 [pdf](https://github.com/Henrique0liveira/Wiki/blob/main/deAcordoGestor%20(1).pdf)
 
 
 Excel só sendo baixado
+
 [Excel](https://github.com/Henrique0liveira/Wiki/blob/main/test.xlsx)
