@@ -30,19 +30,17 @@ Para criar tabelas deve ser utilizado HTML
 
 Exemplo de código
 
-`select
-   *
-from
-   valores
-where
-   id in (1,2,3,4,5,6,7)`
+> `select
+>    *
+>from
+>   valores
+>where
+>   id in (1,2,3,4,5,6,7)`
 
 
 PDFs não tem pré-visualização aqui porém tem no repositorio
-
-[pdf](https://github.com/Henrique0liveira/Wiki/blob/main/deAcordoGestor%20(1).pdf)
+> [pdf](https://github.com/Henrique0liveira/Wiki/blob/main/deAcordoGestor%20(1).pdf)
 
 
 Excel só sendo baixado
-
-[Excel](https://github.com/Henrique0liveira/Wiki/blob/main/test.xlsx)
+> [Excel](https://github.com/Henrique0liveira/Wiki/blob/main/test.xlsx)
