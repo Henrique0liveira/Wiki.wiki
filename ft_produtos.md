@@ -29,7 +29,7 @@ Para criar tabelas deve ser utilizado HTML
 > </table>
 
 PDFs não tem pré-visualização aqui porém tem no repositorio
-[pdf](https://github.com/Henrique0liveira/Wiki/blob/main/deAcordoGestor%20(1).pdf)
+[pdf](https://github.com/Henrique0liveira/Wiki/blob/main/TESTE.pdf)
 
 Excel só sendo baixado
 [Excel](https://github.com/Henrique0liveira/Wiki/blob/main/test.xlsx)
