@@ -39,8 +39,13 @@ Exemplo de código
 
 
 PDFs não tem pré-visualização aqui porém tem no repositorio
-> [pdf](https://github.com/Henrique0liveira/Wiki/blob/main/deAcordoGestor%20(1).pdf)
+> [pdf](https://github.com/Henrique0liveira/Wiki/blob/main/TESTE.pdf)
 
-
-Excel só sendo baixado
+Excel e DOC só sendo baixado
 > [Excel](https://github.com/Henrique0liveira/Wiki/blob/main/test.xlsx)
+
+> [DOCx](https://github.com/Henrique0liveira/Wiki/blob/main/TESTE.docx)
+
+Boa noticia, gifs funcionam kkkkkkkkkkk
+> ![](https://github.com/Henrique0liveira/Wiki/blob/main/dogDance.gif)
+
